@@ -32,7 +32,9 @@ Ollama provides free, local AI models that can be used with Vision Recall. This 
 
 2. **Configure LLM Provider**:
    - Set **LLM Provider** to `Ollama`
-   - Set **API Base URL** to `http://localhost:11434` (default Ollama address)
+   - Set **API Base URL** to `http://localhost:11434/v1` or whatever works for your current setup (i.e. maybe '192.168.x.x', '127.0.0.1', etc.)
+      - Note: Don't forget to add the `/v1` to the end!
+
    - Set the Endpoint and Vision model parameters to be the vision model you decided on (ex. `llama3.2-vision:11b`)
       - Note: For Ollama (or any local) setups, it might be best to make the `endpoint` and `vision` models the same so that you do not have to load both models on your local setup at the same time
 
