@@ -43,7 +43,3 @@ After completing the basic setup, you can:
 1. [Explore example workflows](Example-Workflows) to see how Vision Recall can be integrated into your knowledge management system
 2. Check the [Troubleshooting](Troubleshooting) page if you encounter any issues
 3. Start adding screenshots to your intake folder or use the "Add New Screenshot" command to begin processing
-
-## Video Tutorial
-
-[Coming Soon]
